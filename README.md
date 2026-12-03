@@ -27,7 +27,7 @@
 
 #
 
-Meu nome é João Guilherme, tenho 18 anos e atuo na área de desenvolvimento de software e automação. Possuo conhecimentos em Python, C++, C, Lua e SQL, aplicados ao desenvolvimento de soluções e à criação de projetos. Tenho grande domínio do ambiente Linux, especialmente da distribuição Arch Linux, com experiência em configuração, personalização e administração do sistema. Sou interessado em tecnologia, com foco no aprimoramento contínuo das minhas habilidades e na busca por soluções eficientes e inovadoras.
+Meu nome é João Guilherme, tenho 18 anos e atuo na área de desenvolvimento de software e automação. Possuo conhecimentos em Python, C++, C, Luau e SQL, aplicados ao desenvolvimento de soluções e à criação de projetos. Tenho grande domínio do ambiente Linux, especialmente da distribuição Arch Linux, com experiência em configuração, personalização e administração do sistema. Sou interessado em tecnologia, com foco no aprimoramento contínuo das minhas habilidades e na busca por soluções eficientes e inovadoras.
 
 #
 
